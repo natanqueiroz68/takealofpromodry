@@ -987,11 +987,7 @@
               // Delivery details
               var addrEl = document.getElementById('deliveryAddressText');
               if (addrEl) {
-                if (order.delivery_address && order.delivery_address.trim() && order.delivery_address !== 'Standard Delivery') {
-                  addrEl.textContent = 'Your Home - ' + order.delivery_address;
-                } else {
-                  addrEl.textContent = 'Your Home - Your Address';
-                }
+                addrEl.textContent = 'Your Home - Your Address';
               }
 
               updateStatusBadge(order.status);
